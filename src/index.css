@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #D97706;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+
+  --color-light-primary: #003629;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B4D3E;
+  --color-light-on-primary-container: #8ABDA9;
+  --color-light-secondary: #904D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FE932C;
+  --color-light-on-secondary-container: #663500;
+  --color-light-tertiary: #4C221C;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #673831;
+  --color-light-on-tertiary-container: #E4A399;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F8FAF8;
+  --color-light-on-background: #191C1B;
+  --color-light-surface: #F8FAF8;
+  --color-light-surface-dim: #D8DAD9;
+  --color-light-surface-bright: #F8FAF8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F2;
+  --color-light-surface-container: #ECEEEC;
+  --color-light-surface-container-high: #E6E9E7;
+  --color-light-surface-container-highest: #E1E3E1;
+  --color-light-on-surface: #191C1B;
+  --color-light-surface-variant: #DCE5DF;
+  --color-light-on-surface-variant: #404945;
+  --color-light-outline: #707974;
+  --color-light-outline-variant: #C0C9C3;
+  --color-light-inverse-surface: #2E3130;
+  --color-light-inverse-on-surface: #EFF1EF;
+  --color-light-inverse-primary: #9ED1BD;
+
+  --font-display: "Syne", "IBM Plex Sans Arabic", sans-serif;
+  --font-headline: "Syne", "IBM Plex Sans Arabic", sans-serif;
+  --font-title: "Manrope", "IBM Plex Sans Arabic", sans-serif;
+  --font-body: "Manrope", "IBM Plex Sans Arabic", sans-serif;
+  --font-label: "Manrope", "IBM Plex Sans Arabic", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --ease-state-change: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-state-change: 120ms;
+}
+
+html[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", "Manrope", sans-serif;
+}
+
+html[dir="rtl"] .font-headline,
+html[dir="rtl"] .font-display {
+  font-family: "IBM Plex Sans Arabic", "Syne", sans-serif;
+  letter-spacing: 0 !important;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Exact Stitch typographic token scale */
+.text-display-lg {
+  font-size: 48px;
+  line-height: 54px;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+.text-headline-lg {
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+.text-headline-lg-mobile {
+  font-size: 26px;
+  line-height: 32px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+.text-headline-md {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+.text-title-lg {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+.text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+.text-body-lg {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+.text-body-md {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+.text-body-sm {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+.text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+}
+.text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 700;
+}
+.text-mono-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+.text-mono-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
